@@ -14,6 +14,8 @@ import Buttons from "@/components/appearance/buttons";
 import Background from "@/components/appearance/background";
 import Presets from "@/components/appearance/preset";
 
+const APPEARANCE_SECTIONS = ["profile", "text", "buttons", "background", "presets"];
+
 export default function AppearancePage() {
   const { profile, isLoadingProfile, profileError } = useProfile();
   const { currentCard, isLoadingCard, cardError } = useCard();
@@ -24,7 +26,7 @@ export default function AppearancePage() {
   useEffect(() => {
     const onHashChange = () => {
       const route = window.location.hash.slice(1);
-      if (route) setCurrent(route);
+      if (APPEARANCE_SECTIONS.includes(route)) setCurrent(route);
     };
     const t = window.setTimeout(onHashChange, 0);
     window.addEventListener("hashchange", onHashChange);
@@ -120,7 +122,7 @@ function Links({
   current: string;
   setCurrent: Dispatch<SetStateAction<string>>;
 }) {
-  const sections = ["profile", "text", "buttons", "background", "presets"];
+  const sections = APPEARANCE_SECTIONS;
   return (
     <div className="w-full border-b border-black/20 dark:border-white/20 max-w-150 p-1 flex flex-wrap justify-center sm:justify-start gap-1.5 sm:gap-1">
       {sections.map((sect, i) => {

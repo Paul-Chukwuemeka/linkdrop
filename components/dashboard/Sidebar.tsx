@@ -99,7 +99,7 @@ export function Sidebar() {
             {profile?.fullname || user?.name}
           </p>
           <Link
-            href="/dashboard/appearance#fullname"
+            href="/dashboard/appearance#profile"
             className="shrink-0 text-gray-400 hover:text-brand-green transition-colors"
             aria-label="Edit name"
           >
