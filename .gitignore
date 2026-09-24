@@ -79,3 +79,9 @@ backup.sql
 .superpowers/
 
 .worktrees/
+
+# agent work docs (kept on disk, never committed)
+docs/superpowers/
+landing-page-research.md
+prompt.md
+project.md
