@@ -44,7 +44,7 @@ export default function ClaimForm({ variant }: { variant: Variant }) {
           onChange={(event) => setUsername(event.target.value)}
           spellCheck={false}
           autoComplete="off"
-          className="w-full min-w-0 bg-transparent text-sm font-semibold text-brand-green placeholder:text-[#5a5a48] focus:outline-none"
+          className="w-full min-w-0 bg-transparent text-sm font-semibold text-brand-green placeholder:text-[#5a5a48] focus:outline-none!"
         />
       </label>
       <button
