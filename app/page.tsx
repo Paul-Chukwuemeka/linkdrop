@@ -3,7 +3,6 @@ import Hero from "@/components/landing/Hero";
 import ThemeWall from "@/components/landing/ThemeWall";
 import HowItWorks from "@/components/landing/HowItWorks";
 import FeatureStickers from "@/components/landing/FeatureStickers";
-import Pricing from "@/components/landing/Pricing";
 import FinalCta from "@/components/landing/FinalCta";
 import Footer from "@/components/landing/Footer";
 import { landingFontClass } from "@/lib/fonts";
@@ -19,7 +18,6 @@ export default function Home() {
         <ThemeWall />
         <HowItWorks />
         <FeatureStickers />
-        <Pricing />
         <FinalCta />
       </main>
       <Footer />
