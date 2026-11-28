@@ -111,10 +111,10 @@ export function CollectionBlock({ item }: { item: Collection }) {
             ⠿
           </button>
           <button
-            className="flex flex-1 cursor-pointer items-center justify-center gap-1 text-sm font-semibold capitalize text-neutral-600 dark:text-neutral-400 sm:text-base"
+            className="flex min-w-0 flex-1 cursor-pointer items-center justify-center gap-1 text-sm font-semibold capitalize text-neutral-600 dark:text-neutral-400 sm:text-base"
             onClick={() => setIsEditing(true)}
           >
-            <span className="truncate capitalize">{item.title}</span>
+            <span className="min-w-0 truncate capitalize">{item.title}</span>
             <Pencil className="w-4 h-4 shrink-0" />
           </button>
           <button

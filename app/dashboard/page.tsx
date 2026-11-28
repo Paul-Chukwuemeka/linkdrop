@@ -29,6 +29,21 @@ import { CreateCollection } from "@/components/collections/CreateCollection";
 import { CollectionBlock } from "@/components/collections/CollectionBlock";
 import { CardSwitcher } from "@/components/cards/CardSwitcher";
 
+async function handleReorder(card_id: string, reordered: ItemFromList[]) {
+  const items = reordered.map((item) => ({
+    type: item.type,
+    id: item.content.id,
+    position: item.position,
+  }));
+  const res = await apiFetch(`/api/cards/${card_id}/reorder`, {
+    method: "PATCH",
+    json: {
+      items,
+    },
+  });
+  return res;
+}
+
 export default function DashboardPage() {
   const { profile, profileError } = useProfile();
   const {
@@ -46,6 +61,7 @@ export default function DashboardPage() {
     setCardError,
     renameCard,
   } = useCard();
+
   const { setProfile } = useProfile();
 
   const error = cardError || profileError;
@@ -142,13 +158,13 @@ export default function DashboardPage() {
         <div className="flex flex-col items-center justify-center rounded-xl bg-white dark:bg-neutral-900 p-12 text-center">
           <h3 className="text-lg font-semibold text-neutral-800 dark:text-neutral-200">No cards yet</h3>
           <p className="mt-2 text-sm text-neutral-600 dark:text-neutral-400">
-            Create your first card to start adding links.
+            Create a card to start adding links.
           </p>
           <Link
             href="/dashboard/cards"
             className="mt-6 rounded-full bg-black dark:bg-white dark:text-black px-6 py-2 text-sm font-bold text-white hover:bg-neutral-800 dark:hover:bg-neutral-200 transition-colors"
           >
-            Create your first card
+            Create your card
           </Link>
         </div>
       )}
@@ -290,20 +306,4 @@ export default function DashboardPage() {
     </div>
   );
 }
-
-async function handleReorder(card_id: string, reordered: ItemFromList[]) {
-  const items = reordered.map((item) => ({
-    type: item.type,
-    id: item.content.id,
-    position: item.position,
-  }));
-  const res = await apiFetch(`/api/cards/${card_id}/reorder`, {
-    method: "PATCH",
-    json: {
-      items,
-    },
-  });
-  return res;
-}
-
 

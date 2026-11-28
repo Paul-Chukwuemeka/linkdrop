@@ -61,7 +61,7 @@ function NavItem({
         "transition-colors duration-150",
         mobile
           ? "flex md:hidden flex-col items-center justify-center px-1 py-1 h-10 w-10 touch-manipulation"
-          : "px-2.5 py-2 rounded-lg text-[13px]",
+          : "px-2.5 py-2 rounded-lg text-sm",
         !mobile && active
           ? "bg-[#1B3A1B]/10 text-[#1B3A1B] font-medium dark:bg-brand-green/25 dark:text-[#7ece7e]"
           : "font-semibold text-gray-600 hover:bg-gray-50 hover:text-gray-900 dark:text-neutral-400 dark:hover:bg-neutral-800 dark:hover:text-neutral-100",
@@ -81,6 +81,7 @@ export function Sidebar() {
   const { data: session } = useSession()
   const user = session?.user
   const { profile } = useProfile()
+  const {currentCard} = useCard()
 
   return (
     <aside className="hidden md:flex h-full min-h-0 w-full flex-col gap-3 overflow-y-auto rounded-xl bg-white/60 dark:bg-neutral-900/60 p-3 shadow-(--shadow-nav)    backdrop-blur">
@@ -95,7 +96,7 @@ export function Sidebar() {
 
       <div className="px-2.5 py-3 border-b border-gray-100 dark:border-neutral-800">
         <div className="flex items-center justify-between gap-2">
-          <p className="min-w-0 truncate text-[13px] font-semibold text-gray-900 dark:text-neutral-100">
+          <p className="min-w-0 truncate text-sm font-semibold text-gray-900 dark:text-neutral-100">
             {profile?.fullname || user?.name}
           </p>
           <Link
@@ -119,9 +120,9 @@ export function Sidebar() {
       </nav>
 
       <div className="mt-auto flex flex-col gap-1.5">
-        <PreviewToggle />
+       {currentCard &&<PreviewToggle />}
         <div className="space-y-1.5">
-          {user?.username && (
+          {user?.username && currentCard && (
             <Link
               href={`/u/${encodeURIComponent(user.username)}`}
               target="_blank"
@@ -156,7 +157,7 @@ export function NavBar() {
 
   return (
     <nav className="fixed md:hidden bottom-0 inset-x-0 z-50 bg-white/95 dark:bg-neutral-900/95 backdrop-blur-sm border-t border-neutral-200 dark:border-neutral-700 shadow-[0_-2px_10px_rgba(0,0,0,0.08)] dark:shadow-[0_-2px_10px_rgba(0,0,0,0.3)] safe-area-bottom">
-      <div className="flex items-center justify-between px-5 h-[68px]">
+      <div className="flex items-center justify-between px-5 h-17">
         <div className="flex items-center gap-2">
           <Link
             href="/dashboard"

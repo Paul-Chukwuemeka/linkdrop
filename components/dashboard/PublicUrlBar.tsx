@@ -3,6 +3,7 @@
 import { useProfile } from "@/context/ProfileContext";
 import { Check, Copy } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
+import { useCard } from "@/context/CardContext";
 
 async function copyToClipboard(text: string): Promise<boolean> {
   try {
@@ -15,11 +16,10 @@ async function copyToClipboard(text: string): Promise<boolean> {
 
 export function PublicUrlBar() {
   const { profile } = useProfile();
+  const {currentCard} = useCard()
   const [copied, setCopied] = useState(false);
   const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const host = window.location.host;
-
-  console.log(host);
 
   useEffect(() => {
     return () => {
@@ -40,11 +40,12 @@ export function PublicUrlBar() {
     timerRef.current = setTimeout(() => setCopied(false), 1500);
   }
 
+  if(!currentCard) return
+
   return (
     <div className="sticky top-0 z-50 bg-white dark:bg-neutral-900 border-b border-gray-200 dark:border-neutral-800 px-6 py-3 flex items-center justify-between">
       <a
         href={`/u/${encodeURIComponent(username)}`}
-        target="_blank"
         rel="noopener noreferrer"
         className="min-w-0 text-sm font-medium text-gray-900 dark:text-neutral-100 hover:text-brand-green transition-colors"
       >
