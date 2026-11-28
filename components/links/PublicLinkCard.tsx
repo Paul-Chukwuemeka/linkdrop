@@ -167,7 +167,10 @@ export function PublicLinkCard({
         </>
       )}
 
-      <div ref={menuRef} className="relative shrink-0 self-end">
+      <div
+        ref={menuRef}
+        className={`relative shrink-0 ${layout === "grid" ? "self-end" : "self-center"}`}
+      >
         <button
           className="p-2 opacity-60 hover:opacity-100 transition-opacity"
           onClick={(e) => {
