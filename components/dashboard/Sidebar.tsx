@@ -19,7 +19,7 @@ function PreviewToggle() {
 
   return (
     <button
-      className={`flex items-center lg:hidden justify-center gap-2 px-3 py-2.5 rounded-lg text-sm font-semibold transition-colors ${
+      className={`flex items-center lg:hidden justify-center gap-2 px-3 py-3 rounded-lg text-sm font-semibold transition-colors ${
         isPreview
           ? "bg-black text-white dark:bg-white dark:text-black"
           : "bg-neutral-100 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-700"
@@ -132,7 +132,7 @@ export function Sidebar() {
             </Link>
           )}
           <button
-            className="inline-flex items-center justify-center w-full bg-transparent border border-gray-200 text-xs md:text-[13px] text-gray-700 hover:bg-gray-50 dark:border-neutral-700 dark:text-neutral-300 dark:hover:bg-neutral-800 py-2 px-4 rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green/30"
+            className="inline-flex items-center justify-center w-full bg-transparent border border-gray-200 text-xs md:text-[13px] text-gray-700 hover:bg-gray-50 dark:border-neutral-700 dark:text-neutral-300 dark:hover:bg-neutral-800 py-3 px-4 rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green/30"
             onClick={() => logout()}
           >
             Log out
