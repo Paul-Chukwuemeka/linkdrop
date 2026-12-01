@@ -5,7 +5,7 @@ import { ConfirmModal } from "@/components/ui/ConfirmModal";
 import { SectionCard } from "@/components/ui/SectionCard";
 import { apiFetch, ApiError } from "@/lib/api";
 import { logout } from "@/lib/logout";
-import { AlertTriangle, Trash2 } from "lucide-react";
+import { AlertTriangle } from "lucide-react";
 import { useMemo, useState } from "react";
 import toast from "react-hot-toast";
 
@@ -68,7 +68,6 @@ export function DeleteAccount({
         onClick={() => setIsOpen(true)}
         className="inline-flex h-9 w-auto items-center gap-2 rounded-lg bg-[#DC2626] px-4 text-sm font-medium text-white transition-colors hover:bg-[#B91C1C] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green/30"
       >
-        <Trash2 className="h-4 w-4" />
         Delete my account
       </button>
 
