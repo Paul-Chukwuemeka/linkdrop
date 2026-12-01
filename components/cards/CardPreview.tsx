@@ -87,7 +87,7 @@ const CardPreview = ({ mobile }: { mobile?: boolean }) => {  const { profile } =
           </button>
         )}
         <div
-          className={`w-full max-w-94 h-full min-h-200 rounded-xl overflow-hidden  ring-black/10 ${currentFont?.font?.className || ""}`}
+          className={`w-full max-w-94 h-full min-h-200 rounded-md overflow-hidden  ring-black/10 ${currentFont?.font?.className || ""}`}
           style={backgroundStyle}
         >
           <div className="rounded-3xl w-full p-6">
@@ -119,7 +119,7 @@ const CardPreview = ({ mobile }: { mobile?: boolean }) => {  const { profile } =
       className={`flex items-center px-1 flex-col justify-center relative w-full h-full md:h-auto`}
     >
       <div
-        className={`shadow-(--shadow-card) p-6 rounded-xl sm:rounded-lg sm:p-1 sm:py-2  ring-black/10 overflow-hidden w-[320px] h-180`}
+        className={`shadow-(--shadow-card) p-6 rounded-md sm:rounded-md sm:p-1 sm:py-2  ring-black/10 overflow-hidden w-[320px] h-180`}
         style={backgroundStyle}
       >
         <div

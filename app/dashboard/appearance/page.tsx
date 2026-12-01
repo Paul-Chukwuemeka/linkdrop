@@ -76,7 +76,7 @@ export default function AppearancePage() {
 
   return (
     <div className="flex flex-1 h-full min-w-0 flex-col gap-2 sm:gap-2.5">
-      <div className="bg-white dark:bg-neutral-900 p-4 md:p-5 rounded-xl">
+      <div className="bg-white dark:bg-neutral-900 p-4 md:p-5 rounded-md">
         <h1 className="text-lg sm:text-xl font-extrabold tracking-tight text-neutral-900 dark:text-neutral-100">
           Appearance - ({currentCard?.name})
         </h1>
@@ -86,13 +86,13 @@ export default function AppearancePage() {
       </div>
 
       {error && (
-        <div className="rounded-xl bg-red-50 p-4 text-sm text-red-700  ring-red-100">
+        <div className="rounded-md bg-red-50 p-4 text-sm text-red-700  ring-red-100">
           {error}
         </div>
       )}
 
-      <div className="flex-1 gap-1 md:gap-3 items-center w-full overflow-auto flex justify-center rounded-xl">
-        <div className="overflow-auto rounded-xl bg-white dark:bg-neutral-900 flex justify-center flex-1 w-full p-3 sm:p-4 md:p-5 h-full">
+      <div className="flex-1 gap-1 md:gap-3 items-center w-full overflow-auto flex justify-center rounded-md">
+        <div className="overflow-auto rounded-md bg-white dark:bg-neutral-900 flex justify-center flex-1 w-full p-3 sm:p-4 md:p-5 h-full">
           <div className="w-full max-w-200 text-xs sm:text-[13px] md:text-sm flex flex-col gap-2.5 md:gap-3">
             <Links setCurrent={setCurrent} current={current} />
             {current === "profile" && (
@@ -107,7 +107,7 @@ export default function AppearancePage() {
             {current === "presets" && <Presets />}
           </div>
         </div>
-        <div className="md:p-2 hidden lg:flex bg-white dark:bg-neutral-900 p-2 items-center justify-center rounded-xl h-full">
+        <div className="md:p-2 hidden lg:flex bg-white dark:bg-neutral-900 p-2 items-center justify-center rounded-md h-full">
           <CardPreview />
         </div>
       </div>
@@ -130,7 +130,7 @@ function Links({
           <Link
             href={`#${sect}`}
             key={i}
-            className={`text-sm px-2 py-1 sm:px-2.5 sm:py-1 rounded-lg transition-colors duration-300 text-center capitalize ${
+            className={`text-sm px-2 py-1 sm:px-2.5 sm:py-1 rounded-md transition-colors duration-300 text-center capitalize ${
               current != sect
                 ? "text-black/50 dark:text-white/50 font-semibold hover:text-black/70 dark:hover:text-white/70 hover:bg-black/5 dark:hover:bg-white/5"
                 : "font-extrabold bg-black/10 dark:bg-white/10"

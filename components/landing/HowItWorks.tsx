@@ -25,7 +25,7 @@ export default function HowItWorks() {
       <h2 className="font-(family-name:--font-jetbrains) text-2.75 text-[#5a5a48]">
         {"// how it works"}
       </h2>
-      <div className="mt-3 max-w-[560px] rounded-lg border-2 border-dashed border-[#b9b19b] bg-background-primary px-5 py-1.5">
+      <div className="mt-3 max-w-[560px] rounded-md border-2 border-dashed border-[#b9b19b] bg-background-primary px-5 py-1.5">
         {steps.map((step, index) => (
           <div
             key={step.n}

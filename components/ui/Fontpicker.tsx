@@ -17,7 +17,7 @@ const Fontpicker = () => {
   return (
     <div className="relative">
       <button
-        className="w-full ring ring-black/20 dark:ring-white/20 text-black/70 dark:text-white/70 px-3 sm:px-4 text-base sm:text-lg h-10 sm:h-12 p-2 flex items-center justify-between rounded-lg bg-white dark:bg-neutral-900 transition-colors hover:bg-gray-50 dark:hover:bg-neutral-800"
+        className="w-full ring ring-black/20 dark:ring-white/20 text-black/70 dark:text-white/70 px-3 sm:px-4 text-base sm:text-lg h-10 sm:h-12 p-2 flex items-center justify-between rounded-md bg-white dark:bg-neutral-900 transition-colors hover:bg-gray-50 dark:hover:bg-neutral-800"
         onClick={() => {
           setIsOpen(!isOpen);
         }}
@@ -29,7 +29,7 @@ const Fontpicker = () => {
 
       <Modal isOpen={isOpen} onClose={() => setIsOpen(false)} label="Select Font">
         <div
-          className="w-full max-w-md sm:max-w-lg p-4 sm:p-6 bg-white dark:bg-neutral-900 rounded-xl shadow-(--shadow-card) max-h-[80vh] overflow-y-auto"
+          className="w-full max-w-md sm:max-w-lg p-4 sm:p-6 bg-white dark:bg-neutral-900 rounded-md shadow-(--shadow-card) max-h-[80vh] overflow-y-auto"
           onClick={(e) => e.stopPropagation()}
         >
           <h3 className="text-lg sm:text-xl font-semibold mb-3 sm:mb-4 dark:text-white">Select Font</h3>
@@ -39,7 +39,7 @@ const Fontpicker = () => {
               return (
                 <button
                   key={i}
-                  className={`h-12 sm:h-14 px-4  rounded-lg transition-colors touch-manipulation ${font.font.className} ${
+                  className={`h-12 sm:h-14 px-4  rounded-md transition-colors touch-manipulation ${font.font.className} ${
                     isSelected
                       ? "ring-2 ring-black dark:ring-white bg-black/5 dark:bg-white/10"
                       : "ring-black/20 dark:ring-white/20 hover:ring-black/40 dark:hover:ring-white/40"

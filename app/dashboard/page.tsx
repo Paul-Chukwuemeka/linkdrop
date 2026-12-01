@@ -155,7 +155,7 @@ export default function DashboardPage() {
         </div>
       )}
       {currentCard === null && !isLoadingCard && (
-        <div className="flex flex-col items-center justify-center rounded-xl bg-white dark:bg-neutral-900 p-12 text-center">
+        <div className="flex flex-col items-center justify-center rounded-md bg-white dark:bg-neutral-900 p-12 text-center">
           <h3 className="text-lg font-semibold text-neutral-800 dark:text-neutral-200">No cards yet</h3>
           <p className="mt-2 text-sm text-neutral-600 dark:text-neutral-400">
             Create a card to start adding links.
@@ -168,8 +168,8 @@ export default function DashboardPage() {
           </Link>
         </div>
       )}
-      <div className="flex-1 gap-1 md:gap-4 items-center w-full overflow-auto flex justify-center rounded-xl">
-        <div className="overflow-auto rounded-xl bg-white dark:bg-neutral-900 flex justify-center flex-1 w-full p-3 sm:p-4 md:p-5 h-full">
+      <div className="flex-1 gap-1 md:gap-4 items-center w-full overflow-auto flex justify-center rounded-md">
+        <div className="overflow-auto rounded-md bg-white dark:bg-neutral-900 flex justify-center flex-1 w-full p-3 sm:p-4 md:p-5 h-full">
           <div className="max-w-200 w-full h-fit shrink-0 flex flex-col gap-2.5 sm:gap-3">
             {currentCard && (
               <>
@@ -213,7 +213,7 @@ export default function DashboardPage() {
                 <button
                   onClick={() => updateCurrentCard(currentCard!.id)}
                   disabled={isSettingMain}
-                  className="text-white shadow-(--shadow-card) cursor-pointer font-bold w-30 h-9 bg-[#1B3A1B] px-3 rounded-full text-xs md:text-[13px] disabled:opacity-50"
+                  className="text-white shadow-(--shadow-card) cursor-pointer font-bold w-fit h-9 bg-[#1B3A1B] px-3 rounded-full text-xs md:text-[13px] disabled:opacity-50"
                 >
                   {isSettingMain ? <ButtonLoader label="Saving…" /> : "Set as main card"}
                 </button>
@@ -223,7 +223,7 @@ export default function DashboardPage() {
             </div>
             <div className="flex flex-col gap-2">
               <button
-                className="w-full cursor-pointer inline-flex items-center justify-center gap-2 bg-[#1B3A1B] text-white font-medium py-2.5 px-4 rounded-xl hover:bg-[#2A502A] active:scale-[0.98] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green/30"
+                className="w-full cursor-pointer inline-flex items-center justify-center gap-2 bg-[#1B3A1B] text-white font-medium py-2.5 px-4 rounded-md hover:bg-[#2A502A] active:scale-[0.98] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green/30"
                 onClick={() => {
                   setIsCreatingLink(true);
                 }}
@@ -232,7 +232,7 @@ export default function DashboardPage() {
                 Add link
               </button>
               <button
-                className="w-full cursor-pointer inline-flex items-center justify-center gap-2 rounded-xl border border-gray-200 dark:border-neutral-700 py-2 px-4 text-sm font-medium text-gray-600 dark:text-neutral-300 hover:bg-gray-50 dark:hover:bg-neutral-800 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green/30"
+                className="w-full cursor-pointer inline-flex items-center justify-center gap-2 rounded-md border border-gray-200 dark:border-neutral-700 py-3 px-4 text-sm font-medium text-gray-600 dark:text-neutral-300 hover:bg-gray-50 dark:hover:bg-neutral-800 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green/30"
                 onClick={() => {
                   setIsCreatingCollection(true);
                 }}
@@ -246,7 +246,7 @@ export default function DashboardPage() {
             {(currentCard.items_list?.length || 0) === 0 &&
             !isCreatingLink &&
             !isCreatingCollection ? (
-              <div className="flex flex-col items-center justify-center rounded-xl border-2 border-dashed border-gray-200 dark:border-neutral-700 px-4 py-8 text-center">
+              <div className="flex flex-col items-center justify-center rounded-md border-2 border-dashed border-gray-200 dark:border-neutral-700 px-4 py-8 text-center">
                 <div className="flex h-10 w-10 items-center justify-center rounded-full bg-brand-green/10">
                   <Link2 className="h-5 w-5 text-brand-green" aria-hidden="true" />
                 </div>
@@ -294,12 +294,7 @@ export default function DashboardPage() {
           className="hidden lg:flex bg-gray-100 dark:bg-neutral-800/60 rounded-2xl  border-gray-200 dark:border-neutral-700 p-4 items-center justify-center h-full"
         >
           <div className="w-full">
-            <h3 className="text-[11px] font-semibold text-gray-400 uppercase tracking-wider mb-3">
-              Preview
-            </h3>
-            <div className="mx-auto w-fit bg-white rounded-4xl border-6 border-gray-200 dark:border-neutral-700 shadow-xl p-2">
               <CardPreview />
-            </div>
           </div>
         </div>
       </div>

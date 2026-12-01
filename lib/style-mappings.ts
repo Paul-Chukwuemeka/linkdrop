@@ -17,7 +17,7 @@ export const textSizeClasses = {
 // Button radius mappings
 export const buttonRadiusClasses = {
   pill: "rounded-full",
-  round: "rounded-xl",
+  round: "rounded-md",
   square: "rounded-none",
   rounder: "rounded-2xl",
 };
@@ -114,7 +114,7 @@ export const previewTextSizeClasses = {
 // Button radius mappings
 export const PublicbuttonRadiusClasses = {
   pill: "rounded-full",
-  round: "rounded-xl",
+  round: "rounded-md",
   square: "rounded-none",
   rounder: "rounded-2xl",
 };

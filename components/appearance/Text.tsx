@@ -40,7 +40,7 @@ const Text = () => {
             return (
               <button
                 key={i}
-                className={`${title_size == t ? "ring-2 bg-black/5 dark:bg-white/10 ring-black/30 dark:ring-white/30" : "ring-1 ring-black/30 dark:ring-white/30"} text-[13px] sm:text-sm rounded-lg shrink-0 px-4 sm:px-6 h-10 sm:h-11 capitalize transition-colors`}
+                className={`${title_size == t ? "ring-2 bg-black/5 dark:bg-white/10 ring-black/30 dark:ring-white/30" : "ring-1 ring-black/30 dark:ring-white/30"} text-[13px] sm:text-sm rounded-md shrink-0 px-4 sm:px-6 h-10 sm:h-11 capitalize transition-colors`}
                 onClick={() => {
                   updateCardStyle({ title_size: t });
                 }}
@@ -59,7 +59,7 @@ const Text = () => {
             return (
               <button
                 key={i}
-                className={`${text_size == t ? "ring-2 bg-black/5 dark:bg-white/10 ring-black/30 dark:ring-white/30" : "ring-1 ring-black/30 dark:ring-white/30"} text-[13px] sm:text-sm rounded-lg shrink-0 px-4 sm:px-6 h-10 sm:h-11 capitalize transition-colors`}
+                className={`${text_size == t ? "ring-2 bg-black/5 dark:bg-white/10 ring-black/30 dark:ring-white/30" : "ring-1 ring-black/30 dark:ring-white/30"} text-[13px] sm:text-sm rounded-md shrink-0 px-4 sm:px-6 h-10 sm:h-11 capitalize transition-colors`}
                 onClick={() => {
                   updateCardStyle({ text_size: t });
                 }}

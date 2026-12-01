@@ -115,7 +115,7 @@ export function PublicLinkCard({
     >
       {layout === "row" ? (
         <div className="flex  items-center gap-4 flex-1 min-w-0">
-          <div className="w-8 border h-8 rounded-lg bg-transparent flex items-center justify-center shrink-0 overflow-hidden border-black/10">
+          <div className="w-8 border h-8 rounded-md bg-transparent flex items-center justify-center shrink-0 overflow-hidden border-black/10">
             <img
               width={40}
               height={40}
@@ -137,7 +137,7 @@ export function PublicLinkCard({
         </div>
       ) : layout === "grid" ? (
         <>
-          <div className="w-10 h-10 rounded-lg bg-white flex items-center justify-center shrink-0 overflow-hidden border border-black/10">
+          <div className="w-10 h-10 rounded-md bg-white flex items-center justify-center shrink-0 overflow-hidden border border-black/10">
             <img
               width={40}
               height={40}
@@ -198,7 +198,7 @@ export function PublicLinkCard({
         {menuOpen && (
           <div
             role="menu"
-            className="absolute right-0 top-full mt-2 z-1000 min-w-44 rounded-xl border border-neutral-200 dark:border-neutral-700 bg-neutral-50 dark:bg-neutral-800 shadow-lg overflow-hidden"
+            className="absolute right-0 top-full mt-2 z-1000 min-w-44 rounded-md border border-neutral-200 dark:border-neutral-700 bg-neutral-50 dark:bg-neutral-800 shadow-lg overflow-hidden"
           >
             <button
               role="menuitem"

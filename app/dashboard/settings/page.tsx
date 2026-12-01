@@ -44,7 +44,7 @@ export default function SettingsPage() {
 
   if (isLoading) {
     return (
-      <div className="flex items-center gap-3 rounded-xl bg-white dark:bg-neutral-900 p-6">
+      <div className="flex items-center gap-3 rounded-md bg-white dark:bg-neutral-900 p-6">
         <Spinner />
         <div className="text-sm font-semibold text-neutral-800 dark:text-neutral-200">
           Loading settings…
@@ -55,7 +55,7 @@ export default function SettingsPage() {
 
   return (
     <div className="flex flex-col gap-2 sm:gap-3">
-      <div className="bg-white dark:bg-neutral-900 p-4 md:p-5 rounded-xl">
+      <div className="bg-white dark:bg-neutral-900 p-4 md:p-5 rounded-md">
         <h1 className="text-lg sm:text-xl font-extrabold tracking-tight text-neutral-900 dark:text-neutral-100">
           Settings
         </h1>
@@ -65,7 +65,7 @@ export default function SettingsPage() {
       </div>
 
       {error && (
-        <div className="rounded-xl bg-red-50 p-4 text-sm text-red-700 dark:bg-red-900/30 dark:text-red-300">
+        <div className="rounded-md bg-red-50 p-4 text-sm text-red-700 dark:bg-red-900/30 dark:text-red-300">
           {error}
         </div>
       )}

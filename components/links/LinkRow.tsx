@@ -107,7 +107,7 @@ export function DraggableLink({
         style={style}
         ref={setNodeRef}
         className={[
-          "flex w-full items-center rounded-lg bg-white dark:bg-neutral-900 px-2 py-3 border-b border-gray-100 dark:border-neutral-800 last:border-b-0 shadow-(--shadow-card) sm:px-3 hover:bg-gray-50 dark:hover:bg-neutral-800 transition-colors",
+          "flex w-full items-center rounded-md bg-white dark:bg-neutral-900 px-2 py-3 border-b border-gray-100 dark:border-neutral-800 last:border-b-0 shadow-(--shadow-card) sm:px-3 hover:bg-gray-50 dark:hover:bg-neutral-800 transition-colors",
         ]
           .filter(Boolean)
           .join(" ")}
@@ -155,7 +155,7 @@ export function DraggableLink({
                 {menuOpen && (
                   <div
                     role="menu"
-                    className="absolute right-0 top-full mt-2 z-20 min-w-40 rounded-xl border border-neutral-200 dark:border-neutral-700 bg-white dark:bg-neutral-800 shadow-lg overflow-hidden"
+                    className="absolute right-0 top-full mt-2 z-20 min-w-40 rounded-md border border-neutral-200 dark:border-neutral-700 bg-white dark:bg-neutral-800 shadow-lg overflow-hidden"
                   >
                     {moveTargets.map((target) => (
                       <button

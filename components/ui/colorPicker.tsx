@@ -9,7 +9,7 @@ const ColorPicker = ({ property }: { property: keyof CardTheme }) => {
 
   return (
     <div
-      className="w-full ring ring-black/20 dark:ring-white/20 text-black/70 dark:text-white/70 px-3 sm:px-4 text-base sm:text-lg h-10 sm:h-12 p-2 flex items-center justify-between rounded-lg bg-white dark:bg-neutral-900"
+      className="w-full ring ring-black/20 dark:ring-white/20 text-black/70 dark:text-white/70 px-3 sm:px-4 text-base sm:text-lg h-10 sm:h-12 p-2 flex items-center justify-between rounded-md bg-white dark:bg-neutral-900"
     >
       <span className="text-gray-400 dark:text-gray-500">#</span>
       <label htmlFor={`color-${property}`} className="sr-only">Color value</label>

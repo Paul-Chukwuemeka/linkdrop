@@ -22,7 +22,7 @@ export default function ResetPasswordPage() {
           </Link>
         </div>
 
-        <div className="w-full max-w-md rounded-lg border-2 border-dashed border-[#b9b19b] bg-background-elevated p-6 shadow-[0_20px_50px_-12px_rgba(27,58,27,0.18)] sm:p-8">
+        <div className="w-full max-w-md rounded-md border-2 border-dashed border-[#b9b19b] bg-background-elevated p-6 shadow-[0_20px_50px_-12px_rgba(27,58,27,0.18)] sm:p-8">
           <p className="font-[family-name:var(--font-jetbrains)] text-[11px] text-[#5a5a48]">
             {"// new password"}
           </p>

@@ -15,7 +15,7 @@ export function CreateCollection() {
   const [hasSubmitted, setHasSubmitted] = useState(false);
 
   const nestedInputClassName =
-    "rounded-xl bg-neutral-50 dark:bg-neutral-800 shadow-none ring-neutral-200 dark:ring-neutral-700 focus:ring-[var(--accent)]";
+    "rounded-md bg-neutral-50 dark:bg-neutral-800 shadow-none ring-neutral-200 dark:ring-neutral-700 focus:ring-[var(--accent)]";
 
   function close() {
     if (isSaving) return;
@@ -46,7 +46,7 @@ export function CreateCollection() {
         <div className="flex items-start justify-between gap-4">
           <div className="min-w-0">
             <div className="flex items-center gap-2">
-              <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-black/5 dark:bg-white/10 text-neutral-800 dark:text-neutral-200">
+              <span className="inline-flex h-9 w-9 items-center justify-center rounded-md bg-black/5 dark:bg-white/10 text-neutral-800 dark:text-neutral-200">
                 <FolderPlus className="h-5 w-5" aria-hidden="true" />
               </span>
               <h2 className="text-lg font-extrabold tracking-tight text-neutral-900 dark:text-neutral-100 sm:text-xl">
@@ -82,7 +82,7 @@ export function CreateCollection() {
           </div>
 
           {localError || (hasSubmitted ? error : null) ? (
-            <div className="rounded-xl bg-red-50 p-3 text-sm text-red-700  ring-red-100">
+            <div className="rounded-md bg-red-50 p-3 text-sm text-red-700  ring-red-100">
               {localError || error}
             </div>
           ) : null}

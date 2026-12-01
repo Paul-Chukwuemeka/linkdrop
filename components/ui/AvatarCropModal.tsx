@@ -99,7 +99,7 @@ export function AvatarCropModal({
       >
         <h3 className="text-xl font-bold text-black dark:text-white">Crop avatar</h3>
 
-        <div className="relative w-full h-64 bg-neutral-100 dark:bg-neutral-800 rounded-xl overflow-hidden">
+        <div className="relative w-full h-64 bg-neutral-100 dark:bg-neutral-800 rounded-md overflow-hidden">
           {imageSrc && (
             <Cropper
               image={imageSrc}

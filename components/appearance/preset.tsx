@@ -265,7 +265,7 @@ const Presets = () => {
               <button
                 key={i}
                 onClick={() => handleApplyPreset(preset)}
-                className={`group relative flex flex-col gap-3 p-4 rounded-xl border-2 transition-colors duration-200 hover:scale-[1.02] hover:shadow-lg ${
+                className={`group relative flex flex-col gap-3 p-4 rounded-md border-2 transition-colors duration-200 hover:scale-[1.02] hover:shadow-lg ${
                   isActive
                     ? "border-black dark:border-white shadow-md"
                     : "border-neutral-200 dark:border-neutral-700 hover:border-neutral-300 dark:hover:border-neutral-600"
@@ -273,7 +273,7 @@ const Presets = () => {
                 aria-pressed={isActive}
               >
                 <div
-                  className={` w-full aspect-4/3 rounded-lg shadow-inner overflow-hidden relative`}
+                  className={` w-full aspect-4/3 rounded-md shadow-inner overflow-hidden relative`}
                   style={bgStyle}
                 >
                   <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 p-3">

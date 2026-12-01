@@ -83,7 +83,7 @@ export function CardSwitcher() {
       </button>
 
       {isOpen && (
-        <div className="absolute right-0 top-full z-50 mt-1 min-w-48 rounded-xl bg-white dark:bg-neutral-800 shadow-lg  ring-black/5 dark:ring-white/10 py-1" role="menu">
+        <div className="absolute right-0 top-full z-50 mt-1 min-w-48 rounded-md bg-white dark:bg-neutral-800 shadow-lg  ring-black/5 dark:ring-white/10 py-1" role="menu">
           {cards.map((card) => (
             <button
               key={card.id}

@@ -5,7 +5,7 @@ import CardPreview from "@/components/cards/CardPreview";
 export default function DashboardCardsPage() {
   return (
     <div className="flex min-w-0 h-full flex-col gap-2 sm:gap-3 items-center">
-      <div className="bg-white dark:bg-neutral-900 w-full p-4 md:p-5 rounded-xl shadow-(--shadow-card)   ">
+      <div className="bg-white dark:bg-neutral-900 w-full p-4 md:p-5 rounded-md shadow-(--shadow-card)   ">
         <h1 className="text-lg sm:text-xl font-extrabold tracking-tight text-neutral-900 dark:text-neutral-100">
           Cards
         </h1>
@@ -13,10 +13,10 @@ export default function DashboardCardsPage() {
           Manage the pages you publish under your username.
         </p>
       </div>
-      <div className="flex-1 gap-1 md:gap-3 items-center w-full overflow-auto flex justify-center rounded-xl">
+      <div className="flex-1 gap-1 md:gap-3 items-center w-full overflow-auto flex justify-center rounded-md">
         <CardsOverview />
         <div
-          className="md:p-2 hidden lg:flex bg-white dark:bg-neutral-900 p-2 items-center justify-center rounded-xl h-full"
+          className="md:p-2 hidden lg:flex bg-white dark:bg-neutral-900 p-2 items-center justify-center rounded-md h-full"
         >
           <div className="flex flex-col items-center justify-center gap-3">
             <CardPreview />

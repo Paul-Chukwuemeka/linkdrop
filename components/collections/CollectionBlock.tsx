@@ -96,7 +96,7 @@ export function CollectionBlock({ item }: { item: Collection }) {
         style={style}
         ref={setNodeRef}
         className={[
-          "flex flex-col gap-2 rounded-xl bg-neutral-100 dark:bg-neutral-800 p-3 shadow-(--shadow-card)    sm:gap-3 sm:rounded-2xl sm:p-4",
+          "flex flex-col gap-2 rounded-md bg-neutral-100 dark:bg-neutral-800 p-3 shadow-(--shadow-card)    sm:gap-3 sm:rounded-2xl sm:p-4",
         ]
           .filter(Boolean)
           .join(" ")}

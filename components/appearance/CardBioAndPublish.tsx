@@ -57,7 +57,7 @@ export function CardBioAndPublish() {
         </div>
       )}
 
-      <div className="flex items-center justify-between gap-3 rounded-xl bg-white dark:bg-neutral-900 p-4  ring-black/5">
+      <div className="flex items-center justify-between gap-3 rounded-md bg-white dark:bg-neutral-900 p-4  ring-black/5">
         <div>
           <div className="text-[13px] font-bold text-neutral-800 dark:text-neutral-200">
             Public page
@@ -88,7 +88,7 @@ export function CardBioAndPublish() {
 
       {pageUrl && (
         <div className="flex flex-col gap-2">
-          <div className="flex items-center gap-2 rounded-lg bg-black/5 dark:bg-white/5 px-3 py-2 text-xs font-mono text-neutral-700 dark:text-neutral-300">
+          <div className="flex items-center gap-2 rounded-md bg-black/5 dark:bg-white/5 px-3 py-2 text-xs font-mono text-neutral-700 dark:text-neutral-300">
             <span className="min-w-0 flex-1 truncate">{pageUrl}</span>
             <button
               onClick={handleCopy}

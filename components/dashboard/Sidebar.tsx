@@ -19,7 +19,7 @@ function PreviewToggle() {
 
   return (
     <button
-      className={`flex items-center lg:hidden justify-center gap-2 px-3 py-3 rounded-lg text-sm font-semibold transition-colors ${
+      className={`flex items-center lg:hidden justify-center gap-2 px-3 py-3 rounded-md text-sm font-semibold transition-colors ${
         isPreview
           ? "bg-black text-white dark:bg-white dark:text-black"
           : "bg-neutral-100 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-700"
@@ -61,7 +61,7 @@ function NavItem({
         "transition-colors duration-150",
         mobile
           ? "flex md:hidden flex-col items-center justify-center px-1 py-1 h-10 w-10 touch-manipulation"
-          : "px-2.5 py-2 rounded-lg text-sm",
+          : "px-2.5 py-2 rounded-md text-sm",
         !mobile && active
           ? "bg-[#1B3A1B]/10 text-[#1B3A1B] font-medium dark:bg-brand-green/25 dark:text-[#7ece7e]"
           : "font-semibold text-gray-600 hover:bg-gray-50 hover:text-gray-900 dark:text-neutral-400 dark:hover:bg-neutral-800 dark:hover:text-neutral-100",
@@ -84,7 +84,7 @@ export function Sidebar() {
   const {currentCard} = useCard()
 
   return (
-    <aside className="hidden md:flex h-full min-h-0 w-full flex-col gap-3 overflow-y-auto rounded-xl bg-white/60 dark:bg-neutral-900/60 p-3 shadow-(--shadow-nav)    backdrop-blur">
+    <aside className="hidden md:flex h-full min-h-0 w-full flex-col gap-3 overflow-y-auto rounded-md bg-white/60 dark:bg-neutral-900/60 p-3 shadow-(--shadow-nav)    backdrop-blur">
       <div className="flex items-center justify-between">
         <Link
           href="/"
@@ -126,13 +126,13 @@ export function Sidebar() {
             <Link
               href={`/u/${encodeURIComponent(user.username)}`}
               target="_blank"
-              className="inline-flex text-xs md:text-[13px] items-center justify-center w-full bg-brand-green hover:bg-brand-green-hover text-white font-medium py-2 px-4 rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green/30"
+              className="inline-flex text-xs md:text-[13px] items-center h-10 justify-center w-full bg-brand-green hover:bg-brand-green-hover text-white font-medium py-2 px-4 rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green/30"
             >
               View public page
             </Link>
           )}
           <button
-            className="inline-flex items-center justify-center w-full bg-transparent border border-gray-200 text-xs md:text-[13px] text-gray-700 hover:bg-gray-50 dark:border-neutral-700 dark:text-neutral-300 dark:hover:bg-neutral-800 py-3 px-4 rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green/30"
+            className="inline-flex items-center justify-center w-full bg-transparent border border-gray-200 text-xs md:text-[13px] text-gray-700 hover:bg-gray-50 dark:border-neutral-700 dark:text-neutral-300 dark:hover:bg-neutral-800 py-3 px-4 rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green/30"
             onClick={() => logout()}
           >
             Log out
@@ -173,7 +173,7 @@ export function NavBar() {
 
           <Link
             href="/dashboard/cards"
-            className={`flex items-center justify-center w-11 h-11 rounded-xl transition-colors touch-manipulation ${
+            className={`flex items-center justify-center w-11 h-11 rounded-md transition-colors touch-manipulation ${
               isCardsActive
                 ? "bg-black text-white dark:bg-white dark:text-black"
                 : "text-neutral-500 dark:text-neutral-400 hover:bg-neutral-100 dark:hover:bg-neutral-800"
@@ -185,7 +185,7 @@ export function NavBar() {
 
           <Link
             href="/dashboard/appearance"
-            className={`flex items-center justify-center w-11 h-11 rounded-xl transition-colors touch-manipulation ${
+            className={`flex items-center justify-center w-11 h-11 rounded-md transition-colors touch-manipulation ${
               isAppearanceActive
                 ? "bg-black text-white dark:bg-white dark:text-black"
                 : "text-neutral-500 dark:text-neutral-400 hover:bg-neutral-100 dark:hover:bg-neutral-800"
@@ -197,7 +197,7 @@ export function NavBar() {
 
           <Link
             href="/dashboard/settings"
-            className={`flex items-center justify-center w-11 h-11 rounded-xl transition-colors touch-manipulation ${
+            className={`flex items-center justify-center w-11 h-11 rounded-md transition-colors touch-manipulation ${
               isSettingsActive
                 ? "bg-black text-white dark:bg-white dark:text-black"
                 : "text-neutral-500 dark:text-neutral-400 hover:bg-neutral-100 dark:hover:bg-neutral-800"
@@ -209,7 +209,7 @@ export function NavBar() {
         </div>
 
         <button
-          className={`flex items-center justify-center w-11 h-11 rounded-xl transition-colors touch-manipulation ${
+          className={`flex items-center justify-center w-11 h-11 rounded-md transition-colors touch-manipulation ${
             isPreview
               ? "bg-black text-white dark:bg-white dark:text-black"
               : "text-neutral-500 dark:text-neutral-400 hover:bg-neutral-100 dark:hover:bg-neutral-800"
@@ -220,7 +220,7 @@ export function NavBar() {
           <PiEyeBold className="text-xl" />
         </button>
         <button
-          className="flex items-center justify-center w-11 h-11 rounded-xl transition-colors text-neutral-500 dark:text-neutral-400 hover:bg-neutral-100 dark:hover:bg-neutral-800 touch-manipulation"
+          className="flex items-center justify-center w-11 h-11 rounded-md transition-colors text-neutral-500 dark:text-neutral-400 hover:bg-neutral-100 dark:hover:bg-neutral-800 touch-manipulation"
           onClick={() => logout()}
           aria-label="Log out"
         >

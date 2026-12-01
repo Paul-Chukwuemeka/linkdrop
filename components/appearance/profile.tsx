@@ -238,7 +238,7 @@ const Profile = () => {
         </label>
 
         <div className="flex flex-col gap-3">
-          <div className="flex items-center justify-between gap-3 rounded-xl bg-white dark:bg-neutral-900 p-3  ring-black/5">
+          <div className="flex items-center justify-between gap-3 rounded-md bg-white dark:bg-neutral-900 p-3  ring-black/5">
             <div>
               <div className="text-[13px] font-bold text-neutral-800 dark:text-neutral-200">
                 Use profile bio

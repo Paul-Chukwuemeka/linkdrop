@@ -73,7 +73,7 @@ export default function ThemeWall() {
               />
 
             ) : null}
-            <div className={`rounded-xl p-2.5 ${theme.surface}`}>
+            <div className={`rounded-md p-2.5 ${theme.surface}`}>
               <div className={`mx-auto h-6.5 w-6.5 rounded-full ${theme.avatar}`} />
               <div className={`mx-auto mt-2 h-1.5 w-3/5 rounded-full ${theme.bar}`} />
               <div className={`mt-2 h-3.5 ${theme.link}`} />

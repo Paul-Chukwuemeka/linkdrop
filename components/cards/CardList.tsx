@@ -24,7 +24,7 @@ export function CardList({
 
   return (
     <div className="flex flex-col w-full max-w-200 gap-2 sm:gap-3">
-      <div className="bg-white dark:bg-neutral-900 border border-gray-200 dark:border-neutral-800 rounded-xl p-3.5 sm:p-4">
+      <div className="bg-white dark:bg-neutral-900 border border-gray-200 dark:border-neutral-800 rounded-md p-3.5 sm:p-4">
         <h3 className="text-sm font-semibold text-gray-900 dark:text-neutral-100">
           Create a card
         </h3>
@@ -40,7 +40,7 @@ export function CardList({
             type="button"
             onClick={() => onCreateCard(name)}
             disabled={isCreating}
-            className="shrink-0 inline-flex h-10 items-center justify-center justify-self-start rounded-lg bg-brand-green px-5 text-sm font-medium text-white transition-colors hover:bg-brand-green-hover disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green/30"
+            className="shrink-0 inline-flex h-10 items-center justify-center justify-self-start rounded-md bg-brand-green px-5 text-sm font-medium text-white transition-colors hover:bg-brand-green-hover disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green/30"
           >
             {isCreating ? <ButtonLoader label="Creating…" onDark /> : "Create"}
           </button>
@@ -58,7 +58,7 @@ export function CardList({
 
       <div className="flex flex-col gap-2">
         {cards.length === 0 ? (
-          <div className="flex flex-col items-center justify-center rounded-xl bg-white dark:bg-neutral-900 p-6 border border-gray-200 dark:border-neutral-800 text-center">
+          <div className="flex flex-col items-center justify-center rounded-md bg-white dark:bg-neutral-900 p-6 border border-gray-200 dark:border-neutral-800 text-center">
             <div className="flex h-12 w-12 items-center justify-center rounded-full bg-brand-green/10">
               <IdCard className="h-6 w-6 text-brand-green" />
             </div>

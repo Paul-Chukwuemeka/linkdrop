@@ -170,7 +170,7 @@ const Background = () => {
         <h2 className="text-[13px] sm:text-sm font-semibold">Background Style</h2>
         <div className="flex flex-wrap gap-2 sm:gap-3">
           <button
-            className={`flex flex-col items-center gap-1 sm:gap-2 font-semibold text-black/60 dark:text-white/60 text-sm sm:text-base p-2 sm:p-3 rounded-lg transition-colors touch-manipulation ${bg_type == "solid" ? "ring-2 ring-black/50 dark:ring-white/50" : "ring-1 ring-black/20 dark:ring-white/20"}`}
+            className={`flex flex-col items-center gap-1 sm:gap-2 font-semibold text-black/60 dark:text-white/60 text-sm sm:text-base p-2 sm:p-3 rounded-md transition-colors touch-manipulation ${bg_type == "solid" ? "ring-2 ring-black/50 dark:ring-white/50" : "ring-1 ring-black/20 dark:ring-white/20"}`}
             onClick={() => updateCardStyle({ bg_type: "solid" })}
             aria-pressed={bg_type == "solid"}
           >
@@ -181,7 +181,7 @@ const Background = () => {
             <p>Solid</p>
           </button>
           <button
-            className={`flex flex-col items-center gap-1 sm:gap-2 font-semibold text-black/60 dark:text-white/60 text-sm sm:text-base p-2 sm:p-3 rounded-lg transition-colors touch-manipulation ${bg_type == "gradient" ? "ring-2 ring-black/50 dark:ring-white/50" : "ring-1 ring-black/20 dark:ring-white/20"}`}
+            className={`flex flex-col items-center gap-1 sm:gap-2 font-semibold text-black/60 dark:text-white/60 text-sm sm:text-base p-2 sm:p-3 rounded-md transition-colors touch-manipulation ${bg_type == "gradient" ? "ring-2 ring-black/50 dark:ring-white/50" : "ring-1 ring-black/20 dark:ring-white/20"}`}
             onClick={() => updateCardStyle({ bg_type: "gradient" })}
             aria-pressed={bg_type == "gradient"}
           >
@@ -192,7 +192,7 @@ const Background = () => {
             <p>Gradient</p>
           </button>
           <button
-            className={`flex flex-col items-center gap-1 sm:gap-2 font-semibold text-black/60 dark:text-white/60 text-sm sm:text-base p-2 sm:p-3 rounded-lg transition-colors touch-manipulation ${bg_type == "image" ? "ring-2 ring-black/50 dark:ring-white/50" : "ring-1 ring-black/20 dark:ring-white/20"}`}
+            className={`flex flex-col items-center gap-1 sm:gap-2 font-semibold text-black/60 dark:text-white/60 text-sm sm:text-base p-2 sm:p-3 rounded-md transition-colors touch-manipulation ${bg_type == "image" ? "ring-2 ring-black/50 dark:ring-white/50" : "ring-1 ring-black/20 dark:ring-white/20"}`}
             onClick={() => updateCardStyle({ bg_type: "image" })}
             aria-pressed={bg_type == "image"}
           >
@@ -205,7 +205,7 @@ const Background = () => {
       </div>
 
       {bg_type === "gradient" && (
-        <div className="flex flex-col gap-3 sm:gap-4 p-3 sm:p-4 bg-neutral-50 dark:bg-neutral-800 rounded-xl border border-neutral-200 dark:border-neutral-700">
+        <div className="flex flex-col gap-3 sm:gap-4 p-3 sm:p-4 bg-neutral-50 dark:bg-neutral-800 rounded-md border border-neutral-200 dark:border-neutral-700">
           <div>
             <h2 className="text-[13px] sm:text-sm font-semibold mb-2 sm:mb-3">Gradient Colors</h2>
             <p className="text-xs sm:text-[13px] text-neutral-600 dark:text-neutral-400 mb-2 sm:mb-3">
@@ -222,7 +222,7 @@ const Background = () => {
             <h2 className="text-[13px] sm:text-sm font-semibold">Gradient Type</h2>
             <div className="flex gap-2 sm:gap-3 mt-2">
               <button
-                className={`flex-1 py-2 sm:py-3 px-3 sm:px-4 rounded-lg border-2 text-sm font-medium transition-colors touch-manipulation ${
+                className={`flex-1 py-2 sm:py-3 px-3 sm:px-4 rounded-md border-2 text-sm font-medium transition-colors touch-manipulation ${
                   gradient_type === "linear"
                     ? "border-black dark:border-white bg-white dark:bg-neutral-800"
                     : "border-neutral-200 dark:border-neutral-700 hover:border-neutral-300 dark:hover:border-neutral-600"
@@ -233,7 +233,7 @@ const Background = () => {
                 Linear
               </button>
               <button
-                className={`flex-1 py-2 sm:py-3 px-3 sm:px-4 rounded-lg border-2 text-sm font-medium transition-colors touch-manipulation ${
+                className={`flex-1 py-2 sm:py-3 px-3 sm:px-4 rounded-md border-2 text-sm font-medium transition-colors touch-manipulation ${
                   gradient_type === "radial"
                     ? "border-black dark:border-white bg-white dark:bg-neutral-800"
                     : "border-neutral-200 dark:border-neutral-700 hover:border-neutral-300 dark:hover:border-neutral-600"
@@ -255,7 +255,7 @@ const Background = () => {
                   return (
                     <button
                       key={preset.angle}
-                      className={`flex flex-col items-center gap-1 p-2 rounded-lg border-2 transition-colors touch-manipulation ${
+                      className={`flex flex-col items-center gap-1 p-2 rounded-md border-2 transition-colors touch-manipulation ${
                         isActive
                           ? "border-black dark:border-white bg-white dark:bg-neutral-800"
                           : "border-neutral-200 dark:border-neutral-700 hover:border-neutral-300 dark:hover:border-neutral-600 bg-white/50 dark:bg-neutral-800/50"
@@ -288,7 +288,7 @@ const Background = () => {
                       gradient_direction: parseInt(e.target.value),
                     })
                   }
-                  className="w-full h-2 bg-neutral-200 dark:bg-neutral-700 rounded-lg appearance-none cursor-pointer accent-black dark:accent-white"
+                  className="w-full h-2 bg-neutral-200 dark:bg-neutral-700 rounded-md appearance-none cursor-pointer accent-black dark:accent-white"
                 />
               </div>
             </>
@@ -297,7 +297,7 @@ const Background = () => {
       )}
 
       {bg_type === "image" && (
-        <div className="flex flex-col gap-3 p-3 sm:p-4 bg-neutral-50 dark:bg-neutral-800 rounded-xl border border-neutral-200 dark:border-neutral-700">
+        <div className="flex flex-col gap-3 p-3 sm:p-4 bg-neutral-50 dark:bg-neutral-800 rounded-md border border-neutral-200 dark:border-neutral-700">
           <div>
             <h2 className="text-[13px] sm:text-sm font-semibold mb-2">Background Image</h2>
             <p className="text-xs sm:text-[13px] text-neutral-600 dark:text-neutral-400 mb-3">
@@ -307,7 +307,7 @@ const Background = () => {
             {pendingPreview && (
               <div className="mb-4">
                 <div
-                  className="aspect-video w-full rounded-lg ring-2 ring-(--accent) bg-cover bg-center"
+                  className="aspect-video w-full rounded-md ring-2 ring-(--accent) bg-cover bg-center"
                   style={{ backgroundImage: `url(${pendingPreview})` }}
                 />
                 <p className="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
@@ -317,7 +317,7 @@ const Background = () => {
             )}
             {!pendingPreview && cardStyle?.profile_image && (
               <div
-                className="mb-4 aspect-video w-full rounded-lg  ring-black/10 bg-cover bg-center"
+                className="mb-4 aspect-video w-full rounded-md  ring-black/10 bg-cover bg-center"
                 style={{ backgroundImage: `url(${cardStyle.profile_image})` }}
               />
             )}
@@ -331,7 +331,7 @@ const Background = () => {
                   onChange={handleUpload}
                   disabled={isPublishingBg}
                 />
-                <span className="flex items-center justify-center w-full rounded-lg border border-dashed border-neutral-300 dark:border-neutral-600 px-4 py-3 text-sm font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed">
+                <span className="flex items-center justify-center w-full rounded-md border border-dashed border-neutral-300 dark:border-neutral-600 px-4 py-3 text-sm font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed">
                   {pendingFile ? "Change image" : "Upload image"}
                 </span>
               </label>
@@ -344,14 +344,14 @@ const Background = () => {
                   value={imageUrl}
                   onChange={(e) => setImageUrl(e.target.value)}
                   placeholder="Paste image URL"
-                  className="flex-1 rounded-lg bg-white dark:bg-neutral-900 px-3 py-2 text-sm outline-none  ring-neutral-200 dark:ring-neutral-700 focus:ring-(--accent)"
+                  className="flex-1 rounded-md bg-white dark:bg-neutral-900 px-3 py-2 text-sm outline-none  ring-neutral-200 dark:ring-neutral-700 focus:ring-(--accent)"
                   autoComplete="url"
                 />
                 <button
                   type="button"
                   onClick={handleApplyUrl}
                   disabled={!imageUrl.trim()}
-                  className="rounded-lg bg-black dark:bg-white dark:text-black px-4 py-2 text-sm font-semibold text-white disabled:opacity-50"
+                  className="rounded-md bg-black dark:bg-white dark:text-black px-4 py-2 text-sm font-semibold text-white disabled:opacity-50"
                 >
                   Apply
                 </button>

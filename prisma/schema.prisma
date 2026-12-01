@@ -5,11 +5,11 @@ generator client {
 
 datasource db {
   provider = "postgresql"
+  url= "postgresql://postgres:Nigeria%4020@localhost:5432/linkinbio"
 }
 
-// ─── Auth.js Tables ───────────────────────────────────────────────
 
-model Account {
+model Account {d
   id                String  @id @default(uuid()) @db.Uuid
   userId            String  @map("user_id") @db.Uuid
   type              String
@@ -49,7 +49,6 @@ model VerificationToken {
   @@map("verification_tokens")
 }
 
-// ─── Application Tables ───────────────────────────────────────────
 
 model User {
   id          String   @id @default(uuid()) @db.Uuid
